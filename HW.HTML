@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Objects and Arrays Demo</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: black;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            color: green;
+        }
+
+        .container {
+            background: lightblue;
+            padding: 20px;
+            border-radius: 10px;
+            width: 60%;
+            margin: auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        p {
+            font-size: 18px;
+            color:  maroon;
+        }
+
+        .section {
+            margin-top: 20px;
+            padding: 10px;
+            border-top: 2px solid #ddd;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Objects and Arrays Example</h1>
+
+<div class="container" id="output"></div>
+
+<script>
+    let output = document.getElementById("output");
+
+    // 🔹 Object
+    let student = {
+        name: "Jinay",
+        grade: "A",
+        city: "Bangalore"
+    };
+
+    output.innerHTML += "<div class='section'><h2>Object Data</h2>";
+    output.innerHTML += "<p>Name: " + student.name + "</p>";
+    output.innerHTML += "<p>Grade: " + student.grade + "</p>";
+    output.innerHTML += "<p>City: " + student.city + "</p></div>";
+
+    //  Array
+    let fruits = ["Apple", "Banana", "Mango", "Orange"];
+
+    output.innerHTML += "<div class='section'><h2>Array Data</h2>";
+    output.innerHTML += "<p>First Fruit: " + fruits[0] + "</p>";
+    output.innerHTML += "<p>Second Fruit: " + fruits[1] + "</p>";
+
+    //  join()
+    let joined = fruits.join(", ");
+    output.innerHTML += "<p>All Fruits (join): " + joined + "</p>";
+
+    //  pop()
+    let removed = fruits.pop();
+    output.innerHTML += "<p>Removed Fruit (pop): " + removed + "</p>";
+
+    //  Updated array
+    output.innerHTML += "<p>Updated Array: " + fruits.join(", ") + "</p></div>";
+</script>
+
+</body>
+</html>
